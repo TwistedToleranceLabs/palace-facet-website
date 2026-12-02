@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="fold" x1="0" x2="1">
+      <stop stop-color="#a18f75" stop-opacity="0"/>
+      <stop offset=".32" stop-color="#a18f75" stop-opacity=".025"/>
+      <stop offset=".49" stop-color="#796950" stop-opacity=".12"/>
+      <stop offset=".56" stop-color="#fffdf8" stop-opacity=".7"/>
+      <stop offset=".73" stop-color="#fffdf8" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#fffdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="crease" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8a765b" stop-opacity=".04"/>
+      <stop offset=".19" stop-color="#8a765b" stop-opacity=".14"/>
+      <stop offset=".46" stop-color="#8a765b" stop-opacity=".08"/>
+      <stop offset=".72" stop-color="#8a765b" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#8a765b" stop-opacity=".035"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fold)" d="M5 0C6 65 3 113 5 178S4 290 6 358 3 432 5 500 7 591 5 654 3 766 5 831 7 939 4 1000H31C29 936 33 884 31 823S29 713 32 651 30 567 31 499 33 416 30 356 32 245 31 177 29 69 32 0Z"/>
+  <path fill="none" stroke="url(#crease)" stroke-width=".64" d="M18 0C17 68 19.2 110 18 156S19.1 244 17.6 292 18.8 356 18.3 404 17.2 472 18.4 521 17.6 581 18 638 19.2 704 17.9 754 17 816 18.4 870 18.7 949 18 1000"/>
+  <g fill="none" stroke-linecap="round" stroke-width=".52">
+    <path stroke="#8a765b" opacity=".075" d="M18 155Q15 159 12 165M18 405Q21 415 24 420M18 638Q14 645 11 647M18 870Q23 882 25 889"/>
+    <path stroke="#fffef9" opacity=".42" d="M19 156Q17 162 13 166M19 405Q23 414 25 420M19 640Q15 646 12 647M19 870Q24 881 26 889"/>
+  </g>
+</svg>
