@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Northline Home Inspection — Confidence Lives Here Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --forest: #13442F;
+      --forest-deep: #0D3122;
+      --cream: #F6F7F1;
+      --lime: #C4EF8A;
+      --ink: #122E22;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: var(--cream); color: var(--ink); line-height: 1.5; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+    .preview-bar {
+      background: var(--forest-deep); color: #D8E9DF; font-family: 'JetBrains Mono', monospace;
+      font-size: 11px; letter-spacing: 0.08em; text-align: center; padding: 8px 16px;
+      text-transform: uppercase;
+    }
+    .nav {
+      background: #FFFFFF; border-bottom: 1px solid rgba(19, 68, 47, 0.12); padding: 14px 0;
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--forest-deep); text-decoration: none; letter-spacing: -0.02em; font-size: 18px; }
+    .brand-icon { width: 30px; height: 30px; border-radius: 50%; background: var(--forest); color: var(--lime); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px; }
+    .nav-links { display: flex; gap: 22px; font-size: 13.5px; color: #365245; font-weight: 500; }
+    .nav-actions { display: flex; gap: 10px; align-items: center; }
+    .btn-ghost { border: 1px solid rgba(19, 68, 47, 0.25); color: var(--forest); text-decoration: none; padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    .btn-solid { background: var(--forest); color: #FFFFFF; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+    .hero {
+      background:
+        linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px),
+        radial-gradient(circle at 74% 48%, rgba(196, 239, 138, 0.12), transparent 48%),
+        var(--forest);
+      background-size: 36px 36px, 36px 36px, 100% 100%, 100% 100%;
+      color: #FFFFFF;
+      padding: 64px 0 72px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
+    .loc { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: var(--lime); text-transform: uppercase; margin-bottom: 14px; }
+    h1 { font-size: clamp(2.8rem, 5.4vw, 4.4rem); font-weight: 700; line-height: 1.02; letter-spacing: -0.03em; margin: 0 0 18px; }
+    h1 em { font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 500; color: var(--lime); }
+    .lead { font-size: 16.5px; color: #D7E7DD; max-width: 490px; margin: 0 0 26px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .btn-lime { background: var(--lime); color: var(--forest-deep); text-decoration: none; padding: 13px 24px; border-radius: 999px; font-weight: 700; font-size: 14px; }
+    .btn-outline-w { border: 1px solid rgba(255,255,255,0.34); color: #FFFFFF; text-decoration: none; padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: 14px; }
+    .bottom-strip { background: #FFFFFF; padding: 28px 0; border-bottom: 1px solid rgba(19, 68, 47, 0.1); }
+    .strip-grid { display: grid; grid-template-columns: 1.2fr repeat(3, 1fr); gap: 20px; align-items: start; }
+    @media (max-width: 900px) {
+      .nav-links, .btn-ghost { display: none; }
+      .hero-grid, .strip-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">PORTFOLIO ADAPTATION · FICTIONAL SHOWCASE CONCEPT · PALACE &amp; FACET</div>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand"><span class="brand-icon">N</span> NORTHLINE <span style="font-weight:500;font-size:12px;color:#557263;">INSPECTION</span></a>
+      <nav class="nav-links">
+        <span>Service &amp; Fees</span>
+        <span>What We Inspect</span>
+        <span>Sample Report</span>
+        <span>Resources</span>
+      </nav>
+      <div class="nav-actions">
+        <a href="#schedule" class="btn-ghost">Client Reports</a>
+        <a href="#schedule" class="btn-solid">Schedule Inspection</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="loc">● NORTH GEORGIA · METRO ATLANTA</div>
+        <h1>Confidence<br />Lives <em>Here.</em></h1>
+        <p class="lead">
+          Home, seller, new construction, and commercial property inspections built around clarity —
+          helping buyers understand real conditions and move forward with conviction.
+        </p>
+        <div class="cta-row">
+          <a href="#schedule" class="btn-lime">Schedule An Inspection</a>
+          <a href="#schedule" class="btn-outline-w">Explore Service &amp; Fees</a>
+        </div>
+        <div style="font-size:12.5px;color:#B9D3C4;font-family:'JetBrains Mono',monospace;">
+          —— Clear Same-Day Reports · Modern Isometric Walkthrough
+        </div>
+      </div>
+
+      <!-- Pure SVG Isometric Inspection Blueprint -->
+      <div style="display:flex;justify-content:center;">
+        <svg viewBox="0 0 460 340" width="100%" style="max-width:460px;height:auto;" aria-label="Architectural inspection blueprint diagram">
+          <circle cx="240" cy="160" r="118" fill="rgba(196, 239, 138, 0.08)" stroke="rgba(196, 239, 138, 0.25)" stroke-dasharray="4 4" />
+          <polygon points="90,220 230,285 375,220 235,155" fill="#1C5A3E" stroke="#C4EF8A" stroke-opacity="0.4" />
+          <!-- Main House Body -->
+          <polygon points="120,165 235,220 235,270 120,215" fill="#E8ECE3" stroke="#13442F" stroke-width="1.5" />
+          <polygon points="235,220 345,168 345,218 235,270" fill="#CFD8CD" stroke="#13442F" stroke-width="1.5" />
+          <!-- Roof Planes -->
+          <polygon points="108,162 230,95 356,162 235,222" fill="#2A463B" stroke="#C4EF8A" stroke-width="1.5" />
+          <polygon points="230,95 235,222 356,162" fill="#20372E" stroke="#C4EF8A" stroke-width="1.2" />
+          <!-- Windows & Door -->
+          <polygon points="148,190 175,203 175,230 148,217" fill="#9FD3BE" stroke="#13442F" />
+          <polygon points="256,218 282,206 282,245 256,257" fill="#13442F" />
+          <!-- Technical Callout Lines -->
+          <line x1="252" y1="130" x2="310" y2="62" stroke="#C4EF8A" stroke-width="1.2" />
+          <circle cx="252" cy="130" r="4" fill="#C4EF8A" />
+          <text x="316" y="54" fill="#C4EF8A" font-family="JetBrains Mono, monospace" font-size="10">NORTHLINE / PROPERTY ANALYSIS</text>
+          <text x="316" y="70" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10">ROOF &amp; FLASHING</text>
+          <line x1="340" y1="186" x2="386" y2="186" stroke="#C4EF8A" stroke-width="1.2" />
+          <circle cx="340" cy="186" r="4" fill="#C4EF8A" />
+          <text x="390" y="190" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10">EXTERIOR</text>
+          <line x1="196" y1="250" x2="120" y2="295" stroke="#C4EF8A" stroke-width="1.2" />
+          <circle cx="196" cy="250" r="4" fill="#C4EF8A" />
+          <text x="54" y="302" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10">STRUCTURE</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="bottom-strip">
+    <div class="container strip-grid">
+      <div>
+        <div style="font-size:19px;font-weight:700;color:var(--forest);">Your Neighborhood.<br />Your Next Chapter.</div>
+      </div>
+      <div>
+        <strong style="display:block;font-size:14px;">Local Roots</strong>
+        <span style="font-size:13px;color:#4C6458;">Georgia &amp; Regional Service</span>
+      </div>
+      <div>
+        <strong style="display:block;font-size:14px;">Construction-Minded</strong>
+        <span style="font-size:13px;color:#4C6458;">Practical perspective &amp; clarity</span>
+      </div>
+      <div>
+        <strong style="display:block;font-size:14px;">Clarity First</strong>
+        <span style="font-size:13px;color:#4C6458;">Same-day visual reports (404) 555-0144</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

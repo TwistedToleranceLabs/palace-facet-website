@@ -1,0 +1,17 @@
+{
+  "name": "Palace & Facet",
+  "short_name": "Palace & Facet",
+  "description": "Websites, marketing and creative for local home-service businesses in Metro Atlanta.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F2EB",
+  "theme_color": "#15191F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

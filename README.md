@@ -1,9 +1,7 @@
-# Palace & Facet ? Studio Redesign
+# Palace & Facet production frontend backup
 
-Latest studio redesign, published as a separate review site.
+Live site: https://www.palacefacet.com/
 
-Public preview: https://twistedtolerancelabs.github.io/palace-facet-website/
+The 42 files in `dist/` are a byte-for-byte snapshot of the public frontend served on December 4, 2026 (UTC), including the production robots.txt and sitemap.xml. The previous Studio Redesign preview is retained in Git history. GitHub Pages is a pointer to the live site, not a second deployment.
 
-Run locally with `python preview_server.py`, then open http://127.0.0.1:8475/. The deployed frontend uses a dedicated public API adapter for the website check and inquiry forwarding. Private operations, customer records and credentials are excluded. Portfolio adaptations use fictional showcase names and the dental team imagery is synthetic.
-
-All rights reserved.
+This is a static frontend backup, not the editable source, backend, hosting configuration, or a data backup. No private configuration, credentials, or customer records are included.

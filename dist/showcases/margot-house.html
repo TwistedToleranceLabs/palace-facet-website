@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Margot House — A Curious Eatery Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Caveat:wght@600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --stone: #E7E6E2;
+      --charcoal: #2B2926;
+      --terracotta: #9E3E31;
+      --muted: #5B5751;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: 'DM Sans', Arial, sans-serif; background: var(--stone); color: var(--charcoal); line-height: 1.55; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .note { background: var(--charcoal); color: #EAE8E2; text-align: center; font-size: 11px; letter-spacing: 0.1em; padding: 6px 14px; text-transform: uppercase; }
+    .nav { padding: 18px 0; border-bottom: 1px solid rgba(43,41,38,0.12); }
+    .nav-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { text-decoration: none; color: var(--charcoal); }
+    .brand-script { font-family: 'Caveat', cursive; font-size: 28px; display: block; line-height: 0.9; }
+    .brand-sub { font-size: 9.5px; letter-spacing: 0.2em; color: var(--muted); }
+    .nav-links { display: flex; gap: 22px; font-size: 13px; color: var(--muted); }
+    .btn-box { border: 1px solid rgba(43,41,38,0.45); color: var(--charcoal); text-decoration: none; padding: 10px 20px; font-size: 13px; font-weight: 500; }
+    .sub-strip { display: flex; justify-content: space-between; padding: 12px 0; font-size: 11px; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
+    .hero { padding: 24px 0 64px; }
+    .hero-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 48px; align-items: center; }
+    .photo { border-radius: 4px; overflow: hidden; box-shadow: 0 22px 50px rgba(43,41,38,0.14); aspect-ratio: 4 / 4.2; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .eyebrow { font-size: 11px; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; margin-bottom: 10px; }
+    .script-lead { font-family: 'Caveat', cursive; font-size: 28px; color: var(--terracotta); margin-bottom: 6px; }
+    h1 {
+      font-family: 'Bodoni Moda', Georgia, serif; font-weight: 500;
+      font-size: clamp(2.8rem, 5.4vw, 4.5rem); line-height: 0.98;
+      margin: 0 0 20px; letter-spacing: -0.02em;
+    }
+    h1 .hand { font-family: 'Caveat', cursive; font-weight: 600; font-size: 1.08em; }
+    h1 .terra { color: var(--terracotta); display: block; }
+    .desc { max-width: 460px; color: var(--muted); font-size: 15.5px; margin: 0 0 26px; }
+    .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+    .btn-dark { background: var(--charcoal); color: #F5F4F0; text-decoration: none; padding: 13px 26px; font-size: 13.5px; font-weight: 500; }
+    .link-plain { color: var(--charcoal); font-size: 13.5px; font-weight: 500; text-decoration: none; border-bottom: 1px solid rgba(43,41,38,0.35); padding-bottom: 3px; }
+    @media (max-width: 860px) { .nav-links { display: none; } .hero-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="note">PORTFOLIO ADAPTATION · FICTIONAL SHOWCASE CONCEPT · PALACE &amp; FACET</div>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-script">margot house</span>
+        <span class="brand-sub">A CURIOUS EATERY</span>
+      </a>
+      <div class="nav-links">
+        <span>The table</span>
+        <span>The menu</span>
+        <span>The bar</span>
+        <span>Gather with us</span>
+        <span>Find us</span>
+      </div>
+      <a href="#reserve" class="btn-box">Reserve a table</a>
+    </div>
+  </nav>
+
+  <section id="top" class="hero">
+    <div class="container">
+      <div class="sub-strip">
+        <span>HISTORIC DOWNTOWN NEIGHBORHOOD</span>
+        <span>14 COURTHOUSE SQ · EST. 2024</span>
+      </div>
+      <div class="hero-grid">
+        <div>
+          <div class="photo">
+            <img src="/images/showcase/margot-house-dish.jpg" alt="Seared sliced steak with charred broccolini and herb jus plated on oak table" />
+          </div>
+          <div style="display:flex;justify-content:space-between;margin-top:10px;font-size:11px;color:var(--muted);">
+            <span>FROM THE MARGOT HOUSE KITCHEN</span>
+            <span style="font-family:'Caveat',cursive;font-size:18px;color:var(--terracotta);">A little unexpected.</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="eyebrow">STAY CURIOUS · EAT WELL</div>
+          <div class="script-lead">Dear curious appetite,</div>
+          <h1>
+            An evening worth
+            <span class="hand">writing</span>
+            <span class="terra hand">home about.</span>
+          </h1>
+          <p class="desc">
+            Artful plates, a standout pour, and all the time in the world to enjoy them. Step inside
+            and discover what our wood-fired kitchen has been crafting for supper · (404) 555-0175.
+          </p>
+          <div id="reserve" class="cta-row">
+            <a href="#reserve" class="btn-dark">Reserve a table</a>
+            <a href="#reserve" class="link-plain">Explore the menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

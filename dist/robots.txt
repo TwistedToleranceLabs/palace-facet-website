@@ -1,0 +1,19 @@
+User-agent: *
+User-agent: OAI-SearchBot
+Disallow: /
+Allow: /$
+Allow: /flagship/
+Allow: /robots.txt
+Allow: /sitemap.xml
+Disallow: /flagship/inquire
+
+User-agent: AdsBot-Google
+User-agent: AdsBot-Google-Mobile
+User-agent: OAI-AdsBot
+Disallow: /
+Allow: /$
+Allow: /flagship/
+Allow: /robots.txt
+Allow: /sitemap.xml
+
+Sitemap: https://www.palacefacet.com/sitemap.xml
